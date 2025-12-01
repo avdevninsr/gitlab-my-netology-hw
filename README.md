@@ -36,5 +36,5 @@ shutdown_timeout = 0
 **Решение** </br>
  Успешно собранные сборки и файл .gitlab-ci.yml представлены на рисунке 2.1 </br>
 
- <img src="img/Задание 2.PNG" alt="Рисунок 2.1" width="auto" height="auto"></br>
+ <img src="img/Zadanie_2.png" alt="Рисунок 2.1" width="auto" height="auto"></br>
  Рисунок 2.1 Успешно собранные сборки и файл .gitlab-ci.yml
